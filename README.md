@@ -1,6 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0ea5e9,100:22d3ee&text=Hi%20—%20I'm%20Ravi&fontSize=42&fontAlignY=36&desc=Senior%20Software%20Engineer%20•%20AWS%20•%20Distributed%20Systems%20•%20AI/LLMOps&descAlignY=60&animation=fadeIn" alt="hero header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0b1120,100:0ea5e9&text=Hi%20—%20I'm%20Ravi&fontColor=ffffff&font=JetBrains%20Mono&fontSize=42&fontAlignY=36&desc=Senior%20Software%20Engineer%20•%20AWS%20•%20Distributed%20Systems%20•%20AI/LLMOps&descAlignY=60&animation=fadeIn" alt="hero header" />
 </p>
+
+
+
 
 <p align="center">
   <a href="mailto:ravistaprincipal@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ravistaprincipal%40gmail.com-0ea5e9?style=flat-square&logo=gmail&logoColor=white"></a>
@@ -52,9 +55,7 @@ I enjoy turning complex problems into **secure, observable, and cost-aware** sys
 </p>
 
 **Security & protocols**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=grpc,jwt&perline=12" alt="security and protocols" />
-</p>
+
 <p align="left">
   🔐 <img src="https://img.shields.io/badge/OAuth2-Authorization-0ea5e9?style=flat-square&logo=openid&logoColor=white" alt="OAuth2" />
   🔒 <img src="https://img.shields.io/badge/TLS-Encryption-22d3ee?style=flat-square&logo=letsencrypt&logoColor=white" alt="TLS" />
