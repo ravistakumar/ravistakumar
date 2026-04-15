@@ -1,13 +1,17 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0b1120,100:0ea5e9&text=Hi%20—%20I'm%20Ravi&fontColor=ffffff&font=JetBrains%20Mono&fontSize=42&fontAlignY=36&desc=Senior%20Software%20Engineer%20•%20AWS%20•%20Distributed%20Systems%20•%20AI/LLMOps&descAlignY=60&animation=fadeIn" alt="hero header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0b1120,100:0ea5e9&text=Hi%20—%20I'm%20Ravi&fontColor=ffffff&font=JetBrains%20Mono&fontSize=42&fontAlignY=36&desc=Building%20in%20public%20%E2%80%A2%20AI%20agent%20OS%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20AI%2FLLMOps&descAlignY=60&animation=fadeIn" alt="hero header" />
 </p>
-
-
-
 
 <p align="center">
   <a href="mailto:ravistaprincipal@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ravistaprincipal%40gmail.com-0ea5e9?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
+
+---
+
+### 🚀 What I'm building
+I'm going open source — currently building **AgentOS**, an AI-native agent operating system for the desktop. Autonomous agents, local-first, built in public.
+
+> Follow along as I ship in the open for the first time.
 
 ---
 
