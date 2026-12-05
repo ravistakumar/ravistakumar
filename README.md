@@ -16,7 +16,7 @@ I'm going open source — currently building **AgentOS**, an AI-native agent ope
 ---
 
 ### 👋 About me
-Senior Software Engineer (Austin, TX) building **scalable, cloud-native** systems focused on **AWS, distributed systems, microservices, and AI/LLMOps**.  
+Principal Software Engineer (Austin, TX) building **scalable, cloud-native** systems focused on **AWS, distributed systems, microservices, and AI/LLMOps**.  
 I enjoy turning complex problems into **secure, observable, and cost-aware** systems that ship fast.
 
 - 🔐 **DevSecOps first**: IAM hardening, encryption-in-transit, compliance by design  
