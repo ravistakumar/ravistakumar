@@ -1,88 +1,61 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0b1120,100:0ea5e9&text=Hi%20—%20I'm%20Ravi&fontColor=ffffff&font=JetBrains%20Mono&fontSize=42&fontAlignY=36&desc=Building%20in%20public%20%E2%80%A2%20AI%20agent%20OS%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20AI%2FLLMOps&descAlignY=60&animation=fadeIn" alt="hero header" />
-</p>
+# Hi, I'm Ravi
 
-<p align="center">
-  <a href="mailto:ravistaprincipal@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ravistaprincipal%40gmail.com-0ea5e9?style=flat-square&logo=gmail&logoColor=white"></a>
-</p>
+Senior software engineer in Austin, Texas. I build machine-learning and
+backend systems that run real operations, and open-source tools that make
+AI coding agents easier to trust.
 
----
+## At work
 
-### 🚀 What I'm building
-I'm going open source — currently building **AgentOS**, an AI-native agent operating system for the desktop. Autonomous agents, local-first, built in public.
+I lead the machine-learning side of a forecasting product on Vertex AI:
+backtests against a seasonal baseline, a promotion gate before any model
+ships, and accuracy tracked per site. I also shipped its screens and APIs
+end to end (React, Java/Spring Boot, BigQuery).
 
-> Follow along as I ship in the open for the first time.
+Before that I worked on identity and access management: the authentication
+and authorization services that decide, in milliseconds, who and what is
+allowed to do something. In all, 10+ years of backend and platform work
+across retail, banking, healthcare and automotive. Employers and dates are
+on [LinkedIn](https://www.linkedin.com/in/ravifull/).
 
----
+## Open source
 
-### 👋 About me
-Principal Software Engineer (Austin, TX) building **scalable, cloud-native** systems focused on **AWS, distributed systems, microservices, and AI/LLMOps**.  
-I enjoy turning complex problems into **secure, observable, and cost-aware** systems that ship fast.
+Four tools for one question: can you trust what a coding agent did?
 
-- 🔐 **DevSecOps first**: IAM hardening, encryption-in-transit, compliance by design  
-- 🧩 **Event-driven thinking**: decoupled services, idempotent workflows  
-- 📈 **Observability**: metrics, traces, dashboards → faster MTTR
+- **[trysquare](https://github.com/ravistakumar/trysquare)** checks whether
+  the tests would notice if the new code were wrong: mutation testing on the
+  changed lines, a diff of the test suite against the base commit, and the
+  evidence behind the verdict. A CLI, an MCP server and a GitHub Action.
+- **[jackstay](https://github.com/ravistakumar/jackstay)** runs agent work as
+  stages that survive a crash, with approvals tied to the exact commit you
+  saw and a hash-chained record that `jackstay verify` checks.
+- **[holdfast](https://github.com/ravistakumar/holdfast)** keeps what an
+  agent learned and where it left off: one append-only, checksummed log per
+  namespace, served over HTTP, MCP and a CLI.
+- **[charthouse](https://github.com/ravistakumar/charthouse)** tells an agent
+  what the code doesn't say: the rules, decisions, owners and past incidents
+  for the files it is about to change, each with its source.
 
----
+All four are early and written in Go, and each README lists what is not
+there yet. Charthouse's first benchmark found no measurable effect, and its
+README says so.
 
-### 🧰 Tech stack (daily drivers)
+Smaller command-line tools from June 2026:
+[fan](https://github.com/ravistakumar/fan) runs independent coding tasks in
+parallel, each in its own git worktree;
+[cast](https://github.com/ravistakumar/cast) compiles one agent skill for
+several coding agents; and [prr](https://github.com/ravistakumar/prr)
+sharpens a prompt before an agent runs it.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,go,python,js,ts,react,angular,nodejs,fastapi,streamlit,postgres,mysql,mongodb,cassandra,redis,kafka,docker,kubernetes,terraform,aws,linux,git,github,grafana,prometheus&perline=14" alt="skills" />
-</p>
+## How I work
 
-**Programming languages**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,go,python,js,ts,c,cpp,cs,rust,ruby&perline=12" alt="programming languages" />
-</p>
+Spec first, tests first. I build with coding agents, and in the four
+projects above the commit history says so in its co-author lines. What I
+rely on is evidence rather than the agent's word: mutation testing, a crash
+suite that kills the process at every named crash point, documentation that
+the tests execute, and benchmarks that are published when they show nothing.
 
-**Frameworks & libraries**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,react,angular,fastapi,streamlit,hibernate&perline=12" alt="frameworks and libraries" />
-</p>
+## Contact
 
-**Data & messaging**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,cassandra,redis,kafka&perline=12" alt="datastores and messaging" />
-</p>
-<p align="left">
-  🧩 <img src="https://img.shields.io/badge/Avro-Serialization-0ea5e9?style=flat-square&logo=apache&logoColor=white" alt="Avro" />
-  📜 <img src="https://img.shields.io/badge/JSON%20Schema-Validation-22d3ee?style=flat-square&logo=json&logoColor=white" alt="JSON Schema" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/ravifull/) · [Email](mailto:ravistaprincipal@gmail.com)
 
-**DevOps & CI/CD**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=githubactions,docker,kubernetes,terraform&perline=12" alt="devops and ci/cd" />
-</p>
-<p align="left">
-  🛠 <img src="https://img.shields.io/badge/Tekton-Pipelines-0ea5e9?style=flat-square&logo=tekton&logoColor=white" alt="Tekton" />
-</p>
-
-**Security & protocols**
-
-<p align="left">
-  🔐 <img src="https://img.shields.io/badge/OAuth2-Authorization-0ea5e9?style=flat-square&logo=openid&logoColor=white" alt="OAuth2" />
-  🔒 <img src="https://img.shields.io/badge/TLS-Encryption-22d3ee?style=flat-square&logo=letsencrypt&logoColor=white" alt="TLS" />
-  🌐 <img src="https://img.shields.io/badge/HTTP%2FHTTPS-Networking-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white" alt="HTTP/HTTPS" />
-  ⚙️ <img src="https://img.shields.io/badge/REST-API-22d3ee?style=flat-square&logo=postman&logoColor=white" alt="REST" />
-  🔄 <img src="https://img.shields.io/badge/WebSockets-Realtime-0ea5e9?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
-</p>
-
----
-
-### ☁️ AWS (focus area)
-
-Core services I work with hands-on:  
-`EC2` · `S3` · `RDS/Aurora` · `Lambda` · `ECS (Fargate)` · `Bedrock` · `Athena` · `DynamoDB` · `Kendra` · `CloudFront` · `VPC` · `CloudWatch` · `KMS`
-
-Patterns & ops I care about: **zero-downtime deploys**, **least-privilege IAM**, **cost visibility**, **dashboards & alarms**, **secure data paths**.
-
----
-
-### 🤝 Connect
-**Email:** ravistaprincipal@gmail.com  
-**Location:** Austin, TX
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:22d3ee,100:0ea5e9&section=footer" />
-</p>
+The projects here are personal work and are not affiliated with any employer.
